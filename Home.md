@@ -1,1 +1,35 @@
-Welcome to the consorcioMobile wiki!
+# ConsorcioApp — Wiki del Proyecto
+ 
+Aplicación móvil de administración de un consorcio pequeño, desarrollada por el equipo de **Fenix Software** como Proyecto Integrador (ABP 2026).
+ 
+ConsorcioApp permite a la administración gestionar inquilinos, comunicados y reclamos, y permite a los residentes registrar y consultar reclamos, visualizar comunicados y gestionar su perfil, todo autenticado mediante JWT.
+ 
+## 👥 Integrantes
+ 
+| Integrante | Rol |
+|---|---|
+| Gastón Alonso | Desarrollo / Testing — Módulo Perfil de Usuario |
+| [Compañero/a 2] | [A completar] |
+| [Compañero/a 3] | [A completar] |
+ 
+## 📚 Documentación del Proyecto
+ 
+- **Documento de Requerimientos (IEEE830):** [enlace a Google Drive/Docs]
+- **Product Backlog / Historias de Usuario:** [enlace]
+- **Diagramas (Casos de Uso, Arquitectura, etc.):** [enlace]
+## 🧪 Testing
+ 
+- **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
+## 🗂️ Gestión del Proyecto
+ 
+- **Tablero Kanban:** [enlace al Project de GitHub]
+- **Repositorio:** [enlace al repo de GitHub]
+## 🗓️ Cronograma de Entregas
+ 
+| Entrega | Fecha | Contenido |
+|---|---|---|
+| Sprint 1 | 15/09/2026 | Navegabilidad inicial + Plan de Pruebas + Test Cases diseñados |
+| Sprint 2 | 13/10/2026 | Funcionalidad conectada + Ejecución de pruebas + Bugs + Seguridad + Appium |
+| Defensa | 27/10 o 06/11/2026 | Presentación final del proyecto |
+ 
+---
