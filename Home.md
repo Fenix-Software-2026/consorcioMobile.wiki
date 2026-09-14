@@ -11,7 +11,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Gastón Alonso | Desarrollo / Testing — Módulo Perfil de Usuario |
 | Ivan Moreno Rivero | Desarrollador / Testing - Módulo Comunicados |
 | Nahuel Santiago Cufre | Desarrollador / Testing - Módulo Login |
-| [Veronica Cecilia Vargas | Desarrolladora / Testing - Módulo Reclamos |
+| Veronica Cecilia Vargas | Desarrolladora / Testing - Módulo Reclamos |
  
 ## 📚 Documentación del Proyecto
  
@@ -25,7 +25,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
  
 - **Tablero Kanban:** [enlace al Project de GitHub]
 - **Fenix Software:** [Borradores, Organigramas, ABP, etc.](https://drive.google.com/drive/folders/1dX3PsoMNw3wCvl2PAlDv9SQbba-MFXEy?usp=sharing)
-- **Repositorio:** [enlace al repo de GitHub]
+- **Repositorio:** [https://github.com/Fenix-Software-2026/consorcioMobile ]
 ## 🗓️ Cronograma de Entregas
  
 | Entrega | Fecha | Contenido |
