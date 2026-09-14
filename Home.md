@@ -24,6 +24,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 ## 🗂️ Gestión del Proyecto
  
 - **Tablero Kanban:** [enlace al Project de GitHub]
+- **Fenix Software:** [Borradores, Organigramas, ABP, etc.](https://drive.google.com/drive/folders/1dX3PsoMNw3wCvl2PAlDv9SQbba-MFXEy?usp=sharing)
 - **Repositorio:** [enlace al repo de GitHub]
 ## 🗓️ Cronograma de Entregas
  
