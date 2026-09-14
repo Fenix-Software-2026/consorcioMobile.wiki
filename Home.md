@@ -12,7 +12,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Ivan Moreno Rivero | Desarrollador / Testing - Módulo Comunicados |
 | Nahuel Santiago Cufre | Desarrollador / Testing - Módulo Login |
 | Veronica Cecilia Vargas | Desarrolladora / Testing - Módulo Reclamos |
-| Joaquín Romero | Desarrollador / Testing - Módulo Dashboard/residente |
+| Joaquín Romero | Desarrollador / Testing - Módulo Dashboard/residente - Oyente Proyecto integrador 2 |
 | Nicolas Elias Calmucci | Integrante del Proyecto Integrador 2 - Oyente en Desarrollo y Testing |
  
  
