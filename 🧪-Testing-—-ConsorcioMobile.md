@@ -4,8 +4,8 @@ Los documentos contienen el diseño y registro de los casos de prueba, siguiendo
 
 ### 📄 Plan de Pruebas
 
-[Ver Plan de Prueba](https://docs.google.com/document/d/1sFbFGjc1UC5S0SG-bEcnt4kToePJM7Lb/edit?usp=sharing&ouid=117136507985434244525&rtpof=true&sd=true)
+[Ver Plan de Prueba](https://docs.google.com/document/d/1QtoGjFb_0oR1Atorv6cA0-4nTGqrfZT7oI3_OsTdjjI/edit?usp=sharing)
 
 ### 📊 Casos de Pruebas
 
-[Ver Casos de Prueba](https://docs.google.com/spreadsheets/d/14Bi7okIsEzivrnn5_JF3R5wQPkPLw92A/edit?usp=sharing&ouid=117136507985434244525&rtpof=true&sd=true)
+[Ver Casos de Prueba]()
