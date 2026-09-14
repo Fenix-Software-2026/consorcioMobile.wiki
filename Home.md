@@ -26,9 +26,9 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
 ## 🗂️ Gestión del Proyecto
  
-- **Tablero Kanban:** [(https://github.com/orgs/Fenix-Software-2026/projects/2/views/1)]
+- **Tablero Kanban:** (https://github.com/orgs/Fenix-Software-2026/projects/2/views/1)
 - **Fenix Software:** [Borradores, Organigramas, ABP, etc.](https://drive.google.com/drive/folders/1dX3PsoMNw3wCvl2PAlDv9SQbba-MFXEy?usp=sharing)
-- **Repositorio:** [(https://github.com/Fenix-Software-2026/consorcioMobile)]
+- **Repositorio:** (https://github.com/Fenix-Software-2026/consorcioMobile)
 ## 🗓️ Cronograma de Entregas
  
 | Entrega | Fecha | Contenido |
