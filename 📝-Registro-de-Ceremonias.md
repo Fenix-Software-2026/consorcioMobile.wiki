@@ -1,4 +1,4 @@
-# Registro de ceremonias (en proceso, solo estructura)
+### Registro de ceremonias (en proceso, solo estructura)
 
 # 🚀 Navegación del Proyecto
 
