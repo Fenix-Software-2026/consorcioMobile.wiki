@@ -4,11 +4,11 @@ Los documentos contienen el diseño y registro de los casos de prueba, siguiendo
 
 ### 📄 Plan de Pruebas
 
-[Ver Plan de Prueba](https://docs.google.com/spreadsheets/d/14Bi7okIsEzivrnn5_JF3R5wQPkPLw92A/edit?usp=sharing&ouid=109868399550126916518&rtpof=true&sd=true)
+[Ver Plan de Prueba]
 
 ### 📊 Casos de Pruebas
 
-[Ver Casos de Prueba]()
+[Ver Casos de Prueba](https://docs.google.com/spreadsheets/d/14Bi7okIsEzivrnn5_JF3R5wQPkPLw92A/edit?usp=sharing&ouid=109868399550126916518&rtpof=true&sd=true)
 
 ### 📋 Tablero Kamban Testing
 [Ver Tablero](https://github.com/orgs/Fenix-Software-2026/projects/3/views/1)
