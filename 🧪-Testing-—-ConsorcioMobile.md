@@ -9,3 +9,6 @@ Los documentos contienen el diseño y registro de los casos de prueba, siguiendo
 ### 📊 Casos de Pruebas
 
 [Ver Casos de Prueba]()
+
+### 📋 Tablero Kamban Testing
+[Ver Tablero](https://github.com/orgs/Fenix-Software-2026/projects/3/views/1)
