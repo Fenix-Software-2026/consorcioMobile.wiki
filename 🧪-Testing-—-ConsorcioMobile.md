@@ -12,3 +12,9 @@ Los documentos contienen el diseño y registro de los casos de prueba, siguiendo
 
 ### 📋 Tablero Kamban Testing
 [Ver Tablero](https://github.com/orgs/Fenix-Software-2026/projects/3/views/1)
+
+### 🐞 Reporte de Bugs
+
+| ID | Módulo | Título | Link |
+|---|---|---|---|
+| BUG-ALT-01 | Alta de Residentes | Email duplicado en alta de residentes | [Ver reporte](https://docs.google.com/document/d/1RmhNqFNWR_ovwVlz_oX2iJQfsHPlE79ziwd0pAppUnE/edit?usp=sharing)
