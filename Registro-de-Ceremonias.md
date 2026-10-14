@@ -32,7 +32,21 @@
 ---
 * [🌅 Daily Scrum]() — *Sincronización diaria e impedimentos*
 
-** Sprint 2 **
+**Sprint 1*
+
+2026-09-06 16:49 GMT-3 | Daily
+
+**Participantes:**
+
+- Equipo completo
+- Scrum Master
+
+**Notas**
+
+
+---
+
+**Sprint 2**
 
 2026-10-06 15:49 GMT-3 | Daily
 
@@ -40,8 +54,7 @@
 
 - Equipo completo
 - Docente: Mario
-
-
+- Scrum Master
 
 **Notas:**
 
@@ -76,7 +89,7 @@
 * [🔄 Sprint Retrospective](Sprint-Retrospective) — *Planes de acción y mejora continua*
 ---
 
-* [🧼 Backlog Refinement](Backlog-Refinement) — *Priorización y definición de tareas*
+
 
 
 
