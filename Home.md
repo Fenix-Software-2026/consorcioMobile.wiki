@@ -28,16 +28,6 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **ANEXO II:** [ANEXO II](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Anexo-%7C%7C)
 ---
 
-## 🗓️ Cronograma de Entregas
- 
-| Entrega | Fecha | Contenido |
-|---|---|---|
-| Sprint 1 | 15/09/2026 | Navegabilidad inicial + Plan de Pruebas + Test Cases diseñados |
-| Sprint 2 | 13/10/2026 | Funcionalidad conectada + Ejecución de pruebas + Bugs + Seguridad + Appium |
-| Defensa | 27/10 o 06/11/2026 | Presentación final del proyecto |
- 
----
-
 ## 🧪 Testing
  
 - **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
@@ -47,3 +37,13 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 ##  🔒 Ciberseguridad
  
 - **[Cyberseguridad](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/%F0%9F%94%92-Ciberseguridad)** - Plan de seguridad para el aplicativo
+
+---
+
+## 🗓️ Cronograma de Entregas
+ 
+| Entrega | Fecha | Contenido |
+|---|---|---|
+| Sprint 1 | 15/09/2026 | Navegabilidad inicial + Plan de Pruebas + Test Cases diseñados |
+| Sprint 2 | 14/10/2026 | Funcionalidad conectada + Ejecución de pruebas + Bugs + Seguridad + Appium |
+| Defensa | 27/10 o 06/11/2026 | Presentación final del proyecto |
