@@ -17,9 +17,6 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Nicolas Elias Calmucci | Integrante del Proyecto Integrador 2 - Oyente en Modulo Programador de Aplicaciones moviles|
  
  
-## 🧪 Testing
- 
-- **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
 ## 🗂️ Gestión del Proyecto
  
 - **Tablero Kanban:** [Tablero Kanban](https://github.com/orgs/Fenix-Software-2026/projects/2/views/1)
@@ -29,6 +26,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **Ceremonias:** [Registro de Ceremonias](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Registro-de-Ceremonias)
 - **IEEE830:** [Documento IEEE830](https://docs.google.com/document/d/1ny2vHd_zSd6XzYaXHCgQyPvuZo7QLfsvIR2mhjeGOQs/edit?usp=sharing)
 
+---
 
 ## 🗓️ Cronograma de Entregas
  
@@ -39,3 +37,13 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Defensa | 27/10 o 06/11/2026 | Presentación final del proyecto |
  
 ---
+
+## 🧪 Testing
+ 
+- **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
+
+---
+
+##  Cyberseguridad
+ 
+- **[Cyberseguridad]()**
