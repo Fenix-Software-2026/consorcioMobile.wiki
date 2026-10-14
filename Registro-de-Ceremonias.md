@@ -1,18 +1,15 @@
-### Registro de ceremonias (en proceso, solo estructura)
+
 
 # 🚀 Navegación del Proyecto
 
 ## 📋 Gestión del Sprint
+---
 * [🎯 Sprint Planning](Sprint-Planning) — *Objetivos y compromisos*
+---
 * [🌅 Daily Scrum](Daily-Scrum) — *Sincronización diaria e impedimentos*
-* [👁️ Sprint Review](Sprint-Review) — *Demostración y feedback de producto*
-* [🔄 Sprint Retrospective](Sprint-Retrospective) — *Planes de acción y mejora continua*
-* [🧼 Backlog Refinement](Backlog-Refinement) — *Priorización y definición de tareas*
 
 ---
-
-
-
+** Sprint 2 **
 
 2026-10-06 15:49 GMT-3 | Daily
 
@@ -39,7 +36,6 @@
 - También se recomendó evaluar el manejo de la **sesión desde el backend**, evitando almacenar información innecesaria en el teléfono y permitiendo mantener los datos actualizados.
 
 
-
 **Tareas / puntos a considerar:**
 
 - Documentar claramente en el README cómo funciona el registro de usuarios.
@@ -48,3 +44,17 @@
 - Documentar el flujo de navegación y uso general de la aplicación.
 - Evaluar la implementación de recuperación de contraseña.
 - Revisar el manejo de sesiones desde el backend para mantener la información actualizada y reducir el almacenamiento de datos en el dispositivo.
+---
+* [👁️ Sprint Review](Sprint-Review) — *Demostración y feedback de producto*
+---
+
+* [🔄 Sprint Retrospective](Sprint-Retrospective) — *Planes de acción y mejora continua*
+---
+
+* [🧼 Backlog Refinement](Backlog-Refinement) — *Priorización y definición de tareas*
+
+---
+
+
+
+
