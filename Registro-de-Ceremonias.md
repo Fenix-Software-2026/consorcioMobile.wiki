@@ -1,5 +1,5 @@
 
-## 📋 Gestión del Sprint
+## 📋 Gestión del Proyecto
 ---
 * [🎯 Sprint Planning]() — *Objetivos y compromisos*
 
