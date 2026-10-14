@@ -9,15 +9,15 @@
 
 Objetivos y Compromisos por Módulo 
 
-• Módulo Login: Dejar listo el flujo de autenticación seguro mediante JWT.
-• Módulo Comunicados: Permitir a la administración crear y difundir avisos al consorcio.
-• Módulo Reclamos: Lograr que los residentes registren sus quejas y la administración las gestione.
-• Módulo Perfil: Permitir a los usuarios modificar y visualizar sus datos personales.
-• Módulo Contactarnos: Habilitar los canales directos de soporte en la app.
+• Módulo Login: Dejar listo el flujo de autenticación seguro mediante JWT. </br>
+• Módulo Comunicados: Permitir a la administración crear y difundir avisos al consorcio. </br>
+• Módulo Reclamos: Lograr que los residentes registren sus quejas y la administración las gestione.</br>
+• Módulo Perfil: Permitir a los usuarios modificar y visualizar sus datos personales.</br>
+• Módulo Contactarnos: Habilitar los canales directos de soporte en la app.</br>
 
-• Revisión del Backlog: Analizamos los requisitos funcionales de nuestra App de Consorcio (Login, Reclamos, Comunicados, Perfil, etc.).
-• Estimación: Calculamos el esfuerzo de cada tarea para no sobrecargarnos.
-• Compromiso: Cada integrante se adueña de las tareas de su módulo.
+• Revisión del Backlog: Analizamos los requisitos funcionales de nuestra App de Consorcio (Login, Reclamos, Comunicados, Perfil, etc.).</br>
+• Estimación: Calculamos el esfuerzo de cada tarea para no sobrecargarnos.</br>
+• Compromiso: Cada integrante se adueña de las tareas de su módulo.</br>
 
 ---
 * [🌅 Daily Scrum](Daily-Scrum) — *Sincronización diaria e impedimentos*
