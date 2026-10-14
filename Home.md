@@ -25,8 +25,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **Tablero Kanban:** [Tablero Kanban](https://github.com/orgs/Fenix-Software-2026/projects/2/views/1)
 - **Fenix Software:** [Borradores, Organigramas, ABP, etc.](https://drive.google.com/drive/folders/1dX3PsoMNw3wCvl2PAlDv9SQbba-MFXEy?usp=sharing)
 - **Repositorio:** [ConsorcioMobile Repositorio](https://github.com/Fenix-Software-2026/consorcioMobile)
--**Credenciales Provisorias**
-
+- **Credenciales** [Credenciales Provisorias](https://github.com/)
 - **Ceremonias:** [Registro de Ceremonias](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Registro-de-Ceremonias)
 - **IEEE830:** [Documento IEEE830](https://docs.google.com/document/d/1ny2vHd_zSd6XzYaXHCgQyPvuZo7QLfsvIR2mhjeGOQs/edit?usp=sharing)
 
