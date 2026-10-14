@@ -32,7 +32,7 @@
 ---
 * [🌅 Daily Scrum]() — *Sincronización diaria e impedimentos*
 
-**Sprint 1*
+**Sprint 1**
 
 2026-09-06 16:49 GMT-3 | Daily
 
@@ -97,7 +97,7 @@
 
 
 ---
-* [👁️ Sprint Review](Sprint-Review) — *Demostración y feedback de producto*
+* [👁️ Sprint Review]() — *Demostración y feedback de producto*
 
 2026-10-06 15:49 GMT-3 | Review
 
@@ -121,7 +121,7 @@
 * Feedback: Se evalúa el cumplimiento de los Requerimientos No Funcionales de usabilidad (RNF02, RNF04) y compatibilidad (RNF01), asegurando una interfaz intuitiva para usuarios sin conocimientos técnicos previos.
 ---
 
-* [🔄 Sprint Retrospective](Sprint-Retrospective) — *Planes de acción y mejora continua*
+* [🔄 Sprint Retrospective]() — *Planes de acción y mejora continua*
 
 2026-10-13 15:49 GMT-3 | Retro
 
