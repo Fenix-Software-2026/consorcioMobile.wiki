@@ -1,4 +1,4 @@
-# ConsorcioApp — Wiki del Proyecto
+#  Wiki del Proyecto ConsorcioApp
  
 Aplicación móvil de administración de un consorcio pequeño, desarrollada por el equipo de **Fenix Software** como Proyecto Integrador (ABP 2026).
  
@@ -17,7 +17,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Nicolas Elias Calmucci | Integrante del Proyecto Integrador 2 - Oyente en Modulo Programador de Aplicaciones moviles|
  
  
-## 🗂️ Gestión del Proyecto
+## 🗂️ Gestión del Proyecto -  ConsorcioMobile
  
 - **Tablero Kanban:** [Tablero Kanban](https://github.com/orgs/Fenix-Software-2026/projects/2/views/1)
 - **Fenix Software:** [Borradores, Organigramas, ABP, etc.](https://drive.google.com/drive/folders/1dX3PsoMNw3wCvl2PAlDv9SQbba-MFXEy?usp=sharing)
