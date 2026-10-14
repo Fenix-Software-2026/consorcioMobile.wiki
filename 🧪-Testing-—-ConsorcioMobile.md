@@ -18,3 +18,4 @@ Los documentos contienen el diseño y registro de los casos de prueba, siguiendo
 | ID | Módulo | Título | Link |
 |---|---|---|---|
 | BUG-ALT-01 | Alta de Residentes | Email duplicado en alta de residentes | [Ver reporte](https://docs.google.com/document/d/1RmhNqFNWR_ovwVlz_oX2iJQfsHPlE79ziwd0pAppUnE/edit?usp=sharing)
+| BUG-PER-01 | Perfil de Usuario  | mensaje engañoso: el usuario no puede cambiar su contraseña y no sabe por qué; sin pérdida de datos | [Ver reporte](https://docs.google.com/document/d/1zyxbAHOVLPeVITZxu0rh962dehSFY4FQ2jNIvqp8Ij8/edit?usp=sharing)
