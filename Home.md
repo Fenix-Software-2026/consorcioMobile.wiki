@@ -17,11 +17,6 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 | Nicolas Elias Calmucci | Integrante del Proyecto Integrador 2 - Oyente en Modulo Programador de Aplicaciones moviles|
  
  
-## 📚 Documentación del Proyecto
- 
-- **Documento de Requerimientos (IEEE830):** [enlace a Google Drive/Docs]
-- **Product Backlog / Historias de Usuario:** [enlace]
-- **Diagramas (Casos de Uso, Arquitectura, etc.):** [enlace]
 ## 🧪 Testing
  
 - **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
