@@ -11,20 +11,10 @@
 
 ---
 
-## 🛠️ Desarrollo y Técnico
-* [📖 Historias de Usuario](User-Stories) — *Plantillas y criterios de aceptación*
-* [📐 Guía de Estimación](Estimation-Guide) — *Story Points y acuerdos del equipo*
-* [✅ Definition of Done (DoD)](Definition-of-Done) — *Criterios de calidad para terminar una tarea* //
-* [🟢 Definition of Ready (DoR)](Definition-of-Ready) — *Requisitos mínimos para iniciar una tarea* //
 
----
 
-## 👥 Equipo y Acuerdos
-* [🤝 Acuerdos de Equipo](Working-Agreements) — *Horarios, canales de comunicación y normas*
----
----
 
-2026-10-06 15:49 GMT-3 | Daylis
+2026-10-06 15:49 GMT-3 | Daily
 
 **Participantes:**
 
