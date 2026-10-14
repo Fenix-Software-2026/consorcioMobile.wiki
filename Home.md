@@ -28,13 +28,13 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **ANEXO II:** [Videos](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Anexo-%7C%7C)
 ---
 
-## 🧪 Testing
+## 🧪 Testing - ConsorcioMobile
  
 - **[Testing](./%F0%9F%A7%AA-Testing-%E2%80%94-ConsorcioMobile)** — Plan de Pruebas, Planilla de Test Cases, Reporte de Bugs y Tablero Kanban del proyecto.
 
 ---
 
-##  🔒 Ciberseguridad
+##  🔒 Ciberseguridad - ConsorcioMobile
  
 - **[Cyberseguridad](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/%F0%9F%94%92-Ciberseguridad)** - Plan de seguridad para el aplicativo
 
