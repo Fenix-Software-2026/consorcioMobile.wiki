@@ -105,6 +105,7 @@
 
 - Equipo completo
 - Scrum Master
+- Stakeholders / Revisores
 
 **Notas:**
 
