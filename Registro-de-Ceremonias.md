@@ -1,7 +1,4 @@
 
-
-# 🚀 Navegación del Proyecto
-
 ## 📋 Gestión del Sprint
 ---
 * [🎯 Sprint Planning]() — *Objetivos y compromisos*
