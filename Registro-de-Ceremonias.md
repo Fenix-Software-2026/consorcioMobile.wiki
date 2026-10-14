@@ -42,7 +42,21 @@
 - Scrum Master
 
 **Notas**
+* Equipo de Desarrollo y Módulos Asignados: Cada integrante revisa el avance diario según su módulo específico:
 
+* Nahuel Cufre: Módulo Login (RF03, RF04).
+
+* Gerardo Catalas: Módulo Contactarnos (RF13).
+
+* Gastón Alonso: Módulo Perfil de Usuario (RF12).
+
+* Joaquín Romero & Nicolás Calmucci: Módulo Dashboard / Residente (RF11).
+
+* Iván Moreno: Módulo Comunicados (RF09, RF10).
+
+* Verónica Vargas: Módulo Reclamos (RF05, RF06, RF07, RF08).
+
+* Identificación de impedimentos: Se detectan bloqueos técnicos relacionados con el entorno de desarrollo Android (compatibilidad con compileSdk 34, uso de vistas XML en lugar de Compose, manejo de tokens JWT provistos por el backend Django/DRF, y validaciones de unicidad de email o de unidades funcionales 1 a 1).
 
 ---
 
@@ -84,9 +98,45 @@
 
 ---
 * [👁️ Sprint Review](Sprint-Review) — *Demostración y feedback de producto*
+
+2026-10-06 15:49 GMT-3 | Review
+
+**Participantes:**
+
+- Equipo completo
+- Scrum Master
+
+**Notas:**
+
+**Demostración y feedback de producto:**
+
+* Demostración de Funcionalidades (App Android Nativa): Se presenta a los evaluadores el funcionamiento de la app desarrollada en Java (JDK 17) conectada a la API REST (Django + MySQL):
+
+* Inicio de sesión con autenticación JWT y control de acceso por roles (Administrador vs. Residente).
+
+* Pantallas del Administrador: alta de residentes vinculados a una unidad funcional (piso y departamento) (RF02), publicación de comunicados urgentes o regulares (RF09), y gestión y actualización de estados de reclamos (Pendiente ➔ En Proceso ➔ Resuelto ➔ Archivado) (RF08).
+
+* Pantallas del Residente: dashboard simplificado, creación de reclamos con categoría y descripción (RF05), visualización de comunicados en el feed (RF10), cambio de contraseña en el perfil (RF12) y pantalla estática de contacto (RF13).
+
+* Feedback: Se evalúa el cumplimiento de los Requerimientos No Funcionales de usabilidad (RNF02, RNF04) y compatibilidad (RNF01), asegurando una interfaz intuitiva para usuarios sin conocimientos técnicos previos.
 ---
 
 * [🔄 Sprint Retrospective](Sprint-Retrospective) — *Planes de acción y mejora continua*
+
+2026-10-13 15:49 GMT-3 | Retro
+
+**Participantes:**
+
+- Equipo completo
+- Scrum Master
+
+**Notas:**
+
+**Planes de acción y mejora continua:**
+
+* Evaluación del proceso: El equipo analiza el trabajo realizado sobre el repositorio nuevo dedicado exclusivamente al cliente Android (manteniendo separado el frontend web en Angular del repositorio original).
+
+* Planes de acción: Se definen mejoras en la organización del código Java, manejo de errores de red en las peticiones HTTP al backend, y la correcta aplicación del hashing de contraseñas y la trazabilidad de auditoría en acciones críticas (RNF03, RNF05).
 ---
 
 
