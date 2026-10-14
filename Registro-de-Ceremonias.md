@@ -6,7 +6,9 @@
 ---
 * [🎯 Sprint Planning](Sprint-Planning) — *Objetivos y compromisos*
 
-Product Owner, Scrum Master y Developers.
+**Participantes** Product Owner, Scrum Master y equipo completo.
+
+**Notas**
 
 **Objetivos y Compromisos por Módulo**
 
