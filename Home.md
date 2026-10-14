@@ -36,7 +36,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 
 ##  🔒 Ciberseguridad - ConsorcioMobile
  
-- **[Cyberseguridad](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/%F0%9F%94%92-Ciberseguridad)** - Plan de seguridad para el aplicativo
+- **[Cyberseguridad](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/%F0%9F%94%92-Ciberseguridad-%E2%80%90-ConsorcioMobile)** - Plan de seguridad para el aplicativo
 
 ---
 
