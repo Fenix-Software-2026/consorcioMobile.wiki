@@ -1,5 +1,3 @@
-# 🧪 Testing — ConsorcioMobile
-
 En esta sección se encuentra la documentación correspondiente a las pruebas realizadas sobre **ConsorcioMobile**: diseño y registro de los casos de prueba, estrategia de automatización, procedimiento de ejecución, resultados obtenidos y hallazgos de accesibilidad, siguiendo la estructura definida para el proyecto.
 
 > **Punto de entrada único a la documentación de calidad** del proyecto.
