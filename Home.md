@@ -26,6 +26,7 @@ ConsorcioApp permite a la administración gestionar inquilinos, comunicados y re
 - **Ceremonias:** [Registro de Ceremonias](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Registro-de-Ceremonias)
 - **IEEE830:** [Documento IEEE830](https://docs.google.com/document/d/1ny2vHd_zSd6XzYaXHCgQyPvuZo7QLfsvIR2mhjeGOQs/edit?usp=sharing)
 - **ANEXO II:** [Videos](https://github.com/Fenix-Software-2026/consorcioMobile/wiki/Anexo-%7C%7C)
+- **ABP Y POSTER:** [Link al drive](https://drive.google.com/drive/folders/1B9hHvPvBHOBmY-WE0fq1pDjc6qbde0uS?usp=drive_link)
 ---
 
 ## 🧪 Testing - ConsorcioMobile
