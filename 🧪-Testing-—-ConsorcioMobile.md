@@ -109,6 +109,79 @@ python manage.py runserver 0.0.0.0:8000
 adb reverse tcp:8000 tcp:8000
 ```
 
+## Pruebas automatizadas de API con Newman
+
+Se implementó una colección de pruebas automatizadas para verificar el funcionamiento y la seguridad de los endpoints de Reclamos del backend.
+
+### Archivos
+
+Los archivos se encuentran en `tests/api/`:
+
+- **`Reclamos_collection.json`:** colección de Postman con las solicitudes HTTP, las aserciones y las variables propias de la colección. Incluye `recursoBase = reclamos`.
+- **`ejemplo_entorno.json`:** plantilla de entorno con las variables necesarias para la ejecución, como `baseUrl`, usuarios y contraseñas. No contiene credenciales reales.
+- **`reporte-newman.html`:** reporte HTML generado por Newman con los resultados de la ejecución.
+
+### Cobertura de las pruebas
+
+La colección verifica:
+
+- Autenticación mediante JWT.
+- Creación y consulta de reclamos.
+- Consulta del historial de reclamos del residente.
+- Acceso administrativo al listado general.
+- Restricción de acceso a reclamos de otras unidades.
+- Actualización del estado de los reclamos por parte del administrador.
+- Validación de datos enviados.
+- Restricciones de métodos HTTP no permitidos.
+- Respuestas ante solicitudes sin autenticación.
+
+### Configuración del entorno
+
+El archivo `tests/api/ejemplo_entorno.json` se encuentra versionado en el repositorio como plantilla. Contiene los nombres de las variables necesarias para ejecutar las pruebas, pero sus valores están vacíos para proteger las credenciales.
+
+Cada integrante debe crear una copia local llamada `entorno-local.json`, completar los valores correspondientes y utilizar ese archivo para ejecutar Newman.
+
+```powershell
+Copy-Item tests/api/ejemplo_entorno.json tests/api/entorno-local.json
+```
+
+El archivo `entorno-local.json` no debe subirse al repositorio y debe estar incluido en `.gitignore`.
+
+La variable `recursoBase`, cuyo valor es `reclamos`, está definida dentro de `Reclamos_collection.json`, por lo que no necesita configurarse nuevamente en el entorno.
+
+### Ejecución con Newman
+
+Con Newman y el reporter HTML instalados, ejecutar desde la raíz del proyecto:
+
+```powershell
+newman run tests/api/Reclamos_collection.json -e tests/api/entorno-local.json -r cli,html --reporter-html-export tests/api/reporte-newman.html
+```
+
+El reporte puede abrirse en el navegador con:
+
+```powershell
+start tests/api/reporte-newman.html
+```
+
+### Resultados de ejecución
+
+Ejecución registrada el 10/12/2026:
+
+- Solicitudes ejecutadas: 33.
+- Aserciones totales: 121.
+- Aserciones aprobadas: 116.
+- Aserciones fallidas: 5.
+- Tiempo promedio de respuesta: 658 ms.
+- Duración total: 24,2 segundos.
+
+Las cinco aserciones fallidas correspondieron a umbrales de tiempo de respuesta inferiores a 800 ms.
+
+### Consideraciones sobre el entorno
+
+La ejecución documentada se realizó contra el backend desplegado en Alwaysdata, debido a que no se disponía de un entorno de pruebas independiente con datos preparados.
+
+La colección realiza operaciones de creación y modificación de reclamos. Por lo tanto, las ejecuciones contra producción deben contar con autorización previa y considerar sus efectos sobre los datos.
+
 ---
 
 ## 3. 📈 Resultados
@@ -133,6 +206,7 @@ adb reverse tcp:8000 tcp:8000
 | Reporte de análisis estático — Lint (HTML) | `app/build/reports/lint-results-debug.html` |
 
 Los reportes HTML se regeneran en cada corrida ejecutando los comandos de la sección 2.3.
+
 
 ---
 
