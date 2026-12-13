@@ -106,9 +106,8 @@ Según el reporte obtenido, no se identificaron vulnerabilidades clasificadas co
 
 ## 5. Evidencia audiovisual
 
-Se registró una demostración de las correcciones realizadas a partir de las devoluciones recibidas durante el sprint.
 
-🎥 **[[Video demostrativo – Correcciones de Ciberseguridad](https://drive.google.com/drive/folders/1-w6lIuWGUBChFaYHbpYoCY91phRgKnr8?usp=sharing)](https://drive.google.com/drive/folders/1-w6lIuWGUBChFaYHbpYoCY91phRgKnr8?usp=sharing)**
+🎥 **[[Video demostrativo](https://drive.google.com/drive/folders/1-w6lIuWGUBChFaYHbpYoCY91phRgKnr8?usp=sharing)](https://drive.google.com/drive/folders/1-w6lIuWGUBChFaYHbpYoCY91phRgKnr8?usp=sharing)**
 
 ## 6. Planificación de auditorías
 
