@@ -259,7 +259,23 @@ Columnas: **Product Backlog → To Do → In Progress → Testing (QA) → Done*
 | BUG-ALT-01 | Alta de Residentes | Email duplicado en alta de residentes | [Ver reporte](https://docs.google.com/document/d/1RmhNqFNWR_ovwVlz_oX2iJQfsHPlE79ziwd0pAppUnE/edit?usp=sharing) |
 | BUG-PER-01 | Perfil de Usuario | Mensaje engañoso: el usuario no puede cambiar su contraseña y no sabe por qué; sin pérdida de datos | [Ver reporte](https://docs.google.com/document/d/1zyxbAHOVLPeVITZxu0rh962dehSFY4FQ2jNIvqp8Ij8/edit?usp=sharing) |
 | `ACC-01 … ACC-13` | Comunicados | Hallazgos de accesibilidad en el módulo Comunicados | [Issue #82](https://github.com/Fenix-Software-2026/consorcioMobile/issues/82) |
+| BUG-RU-01 | Mis Reclamos | Solicitud GET duplicada al ingresar a Mis Reclamos | [Ver reporte](#bug-ru-01) |
+| ACC-02 | Reclamos – Detalle Reclamo | Ajuste de texto insuficiente y descripciones accesibles duplicadas | [Issue #103](https://github.com/Fenix-Software-2026/consorcioMobile/issues/103) |
 
 ---
+
+### 6. Conclusiones de Testing
+
+Las pruebas realizadas permitieron verificar el funcionamiento de los principales módulos de ConsorcioMobile y su comunicación con el backend.
+
+Se combinaron pruebas unitarias, integración de red, pruebas automatizadas de API, pruebas instrumentadas de interfaz y verificaciones manuales de accesibilidad.
+
+Se comprobaron especialmente los mecanismos de autenticación JWT, autorización según roles, aislamiento de reclamos por unidad y restricciones sobre operaciones no permitidas.
+
+Durante el proceso se detectaron defectos funcionales y hallazgos de accesibilidad, que fueron registrados para su seguimiento en el tablero del proyecto.
+
+Como mejoras futuras se propone ampliar la automatización de interfaz, disponer de un entorno independiente de testing y ejecutar las pruebas mediante integración continua.
+
+La documentación permite identificar los casos ejecutados, sus resultados, las herramientas utilizadas y las evidencias correspondientes.
 
 *Página mantenida por el equipo de **Fenix Software**.*
